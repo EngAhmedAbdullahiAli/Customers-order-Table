@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Customer Table</title>
+    <style>
+      * {
+        padding: 0;
+        margin: 0;
+      }
+      body {
+        background-color: lightblue;
+          font-family: "Bricolage Grotesque", sans-serif;
+          background-image: url(https://img.freepik.com/free-photo/abstract-flowing-neon-wave-background_53876-101942.jpg?semt=ais_se_enriched&w=740&q=80);
+          background-repeat: no-repeat;
+          background-size: cover;
+          height: 100vh;
+          background-position: center;
+      }
+      .customer-order {
+        width: 85%;
+        margin: 50px auto;
+        background-color: rgba(203, 188, 218, 0.468);
+        padding-bottom: 10px;
+        border-radius: 10px;
+
+      }
+      .customer-order h1 {
+        background-color: rgba(240, 248, 255, 0.475);
+        padding: 12px;
+        font-size: 22px;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+      .customer-order table {
+        width: 90%;
+        margin:20px auto;
+        text-align: left;
+        border-spacing: 0;
+        border-radius: 10px;
+        overflow: hidden;
+      }
+     .customer-order table thead{
+        border-radius: 20px;
+     }
+      .customer-order table thead tr {
+        background-color: rgb(215, 216, 218);
+      }
+      .customer-order table thead tr th {
+        padding: 8px;
+        font-size: 14px;
+
+      }
+      .customer-order table tbody tr{
+        background-color: aliceblue;
+      }
+      .customer-order table tbody tr td{
+        padding: 16px;
+      }
+      .customer-order table tbody .even{
+        background-color: rgba(202, 199, 199, 0.758);
+      }
+      .status{
+          padding: 6px 13px;
+        border-radius: 30px;
+      }
+      .delivered{
+        background-color: #69ff69;
+        color: #3d3d3d;
+      }
+      .cancelled{
+        background-color: rgba(250, 48, 48, 0.665);
+        color: brown;
+      }
+      .shipped{
+        background-color: #2da1e8;
+        color: #3d3d3d;
+      }
+      .pending{
+        background-color: #cbbe4b;
+        color: #4b4a4a;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="customer-order">
+      <h1>Customer's Orders</h1>
+
+      <!-- table starts -->
+        <table>
+        <thead>
+          <tr>
+            <th>Id</th>
+            <th>Customer</th>
+            <th>Location</th>
+            <th>Order Date</th>
+            <th>Status</th>
+            <th>Amount</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>Mohamed</td>
+            <td>Banaadir</td>
+            <td>17 Dec,2024</td>
+            <td>
+              <span class="status delivered"> Delivered </span>
+            </td>
+            <td>$128.90</td>
+          </tr>
+           <tr class="even">
+            <td>2</td>
+            <td>ahmed</td>
+            <td>hodan</td>
+            <td>1 july ,2024</td>
+            <td>
+              <span class="status cancelled"> Cancelled </span>
+            </td>
+            <td>$428.90</td>
+          </tr>
+           <tr>
+            <td>3</td>
+            <td>naima</td>
+            <td>ahmed</td>
+            <td>9 june ,2022</td>
+            <td>
+              <span class="status shipped"> Shipped </span>
+            </td>
+            <td>$828.90</td>
+          </tr>
+           <tr class="even">
+            <td>4</td>
+            <td>abdirahman</td>
+            <td>ali</td>
+            <td>1 july ,2024</td>
+            <td>
+              <span class="status pending"> Pending </span>
+            </td>
+            <td>$428.90</td>
+          </tr>
+           <tr>
+            <td>1</td>
+            <td>Mohamed</td>
+            <td>Banaadir</td>
+            <td>17 Dec,2024</td>
+            <td>
+              <span class="status delivered"> Delivered </span>
+            </td>
+            <td>$128.90</td>
+          </tr>
+           <tr class="even">
+            <td>2</td>
+            <td>ahmed</td>
+            <td>hodan</td>
+            <td>1 july ,2024</td>
+            <td>
+              <span class="status cancelled"> Cancelled </span>
+            </td>
+            <td>$428.90</td>
+          </tr>
+           <tr>
+            <td>3</td>
+            <td>naima</td>
+            <td>ahmed</td>
+            <td>9 june ,2022</td>
+            <td>
+              <span class="status shipped"> Shipped </span>
+            </td>
+            <td>$828.90</td>
+          </tr>
+           <tr class="even">
+            <td>4</td>
+            <td>abdirahman</td>
+            <td>ali</td>
+            <td>1 july ,2024</td>
+            <td>
+              <span class="status pending"> Pending </span>
+            </td>
+            <td>$428.90</td>
+          </tr>
+          
+        </tbody>
+      </table>
+    </div>
+  </body>
+</html>
